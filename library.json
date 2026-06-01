@@ -1,0 +1,25 @@
+{
+  "name": "Heltec_ESP32_LoRa_v4",
+  "version": "0.1.0",
+  "description": "Unofficial library for the Heltec WiFi LoRa 32 V4.2 board",
+  "keywords": ["heltec", "lora", "esp32s3", "sx1262", "gnss"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adamkimmins/heltec_v4_unofficial"
+  },
+  "authors": [
+    {
+      "name": "Adam Kimmins",
+      "email": "adam.kimmins23@gmail.com"
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": {
+    "jgromes/RadioLib": "^6.0.0",
+    "ThingPulse/ESP8266 and ESP32 OLED driver for SSD1306 displays": "^4.0.0",
+    "ropg/HotButton": "^1.0.0",
+    "stevemarple/MicroNMEA": "^2.0.6"
+  }
+}

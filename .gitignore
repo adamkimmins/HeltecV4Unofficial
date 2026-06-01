@@ -1,0 +1,5 @@
+.github
+.pio
+.vscode
+examples
+src/tools
